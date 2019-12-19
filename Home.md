@@ -3,6 +3,7 @@ Welcome to the gcc-rust wiki!
 General roadmap:
 * [x] Link with gcc and rustc
 * [x] Trivial functions
+* [x] Local variables and temporaries
 * [x] If/else
 * [x] Match
 * [x] Tuples
@@ -24,6 +25,7 @@ General roadmap:
     * [ ] Correct parameter and return type ABI
     * [ ] Link with core
     * [ ] Link with std
+* [ ] Correct variable scope
 
 `unimplemented!` etc.:
 * TyKinds in do_convert_type:

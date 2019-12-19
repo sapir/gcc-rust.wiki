@@ -23,6 +23,7 @@ General roadmap:
 * [ ] Interoperability
     * [ ] Correct type layout
     * [ ] Correct parameter and return type ABI
+    * [ ] External crate support
     * [ ] Link with core
     * [ ] Link with std
 * [ ] Correct variable scope

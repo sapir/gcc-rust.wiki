@@ -1,6 +1,12 @@
 Welcome to the gcc-rust wiki!
 
 General roadmap:
+* [x] Link with gcc and rustc
+* [x] Trivial functions
+* [x] If/else
+* [x] Match
+* [x] Tuples
+* [x] Basic math operators
 * [ ] Structs
 * [ ] Enums
 * [ ] Access variables, globals by name

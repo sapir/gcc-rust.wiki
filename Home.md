@@ -11,7 +11,7 @@ General roadmap:
 * [x] Structs
 * [x] Enums
 * [x] Function calls
-* [ ] References and dereferences
+* [x] References and dereferences
 * [ ] Arrays and slices
 * [ ] Access variables, globals by name
 * [ ] Static variables
@@ -45,7 +45,7 @@ General roadmap:
     * [ ] Array
     * [ ] Slice
     * [x] RawPtr
-    * [ ] Ref
+    * [x] Ref
     * [x] FnDef
     * [ ] FnPtr
     * [ ] Dynamic
@@ -63,7 +63,7 @@ General roadmap:
     * [ ] Error
 * PlaceBase::Static in get_place
 * ProjectionElems in get_place:
-    * [ ] Deref
+    * [x] Deref
     * [x] Field
     * [ ] Index
     * [ ] ConstantIndex
@@ -73,7 +73,7 @@ General roadmap:
 * BinOp::Offset in convert_rvalue
 * Rvalue types in convert_rvalue:
     * [ ] Repeat
-    * [ ] Ref
+    * [x] Ref
     * [ ] Len
     * [ ] Cast
     * [ ] NullaryOp
@@ -91,14 +91,14 @@ General roadmap:
     * [x] Retag (ignored)
     * [x] AscribeUserType (ignored)
 * Terminator types in convert_basic_block:
-    * [ ] Resume
-    * [ ] Abort
     * [x] Unreachable
-    * [ ] Drop
-    * [ ] DropAndReplace
     * [ ] Call (panics currently ignored)
     * [ ] Assert (currently skipped)
-    * [ ] Yield
-    * [ ] GeneratorDrop
     * [ ] FalseEdges
     * [ ] FalseUnwind
+    * [ ] Drop
+    * [ ] DropAndReplace
+    * [ ] Resume
+    * [ ] Abort
+    * [ ] Yield
+    * [ ] GeneratorDrop

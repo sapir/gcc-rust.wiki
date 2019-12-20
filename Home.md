@@ -10,9 +10,9 @@ General roadmap:
 * [x] Basic math operators
 * [x] Structs
 * [x] Enums
-* [ ] Access variables, globals by name
-* [ ] Function calls
+* [x] Function calls
 * [ ] References and dereferences
+* [ ] Access variables, globals by name
 * [ ] Static variables
 * [ ] Recursive types
 * [ ] Generics

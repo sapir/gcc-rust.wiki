@@ -9,12 +9,13 @@ General roadmap:
 * [x] Tuples
 * [x] Basic math operators
 * [x] Structs
-* [ ] Enums
+* [x] Enums
 * [ ] Access variables, globals by name
 * [ ] Function calls
 * [ ] References and dereferences
 * [ ] Static variables
 * [ ] Recursive types
+* [ ] Generics
 * [ ] Strings
 * [ ] Panics
 * [ ] Complete MIR expressions/statements/terminators support
@@ -34,14 +35,14 @@ General roadmap:
     * [ ] Char
     * [ ] Float
     * [ ] Adt
-        * [ ] struct
-        * [ ] enum
-        * [ ] union
+        * [x] struct
+        * [x] enum
+        * [x] union
     * [ ] Foreign
     * [ ] Str
     * [ ] Array
     * [ ] Slice
-    * [ ] RawPtr
+    * [x] RawPtr
     * [ ] Ref
     * [ ] FnDef
     * [ ] FnPtr
@@ -61,11 +62,11 @@ General roadmap:
 * PlaceBase::Static in get_place
 * ProjectionElems in get_place:
     * [ ] Deref
-    * [ ] Field for any base type that isn't a tuple
+    * [x] Field
     * [ ] Index
     * [ ] ConstantIndex
     * [ ] Subslice
-    * [ ] Downcast
+    * [x] Downcast
 * Most constant types in convert_operand
 * BinOp::Offset in convert_rvalue
 * Rvalue types in convert_rvalue:
@@ -76,21 +77,21 @@ General roadmap:
     * [ ] NullaryOp
         * [ ] SizeOf
         * [ ] Box
-    * [ ] UnaryOp
-        * [ ] Not
-        * [ ] Neg
-    * [ ] Discriminant
+    * [x] UnaryOp
+        * [x] Not
+        * [x] Neg
+    * [x] Discriminant
     * [ ] Aggregate
 * Statement types in convert_basic_block:
-    * [ ] FakeRead
-    * [ ] SetDiscriminant
+    * [x] SetDiscriminant
     * [ ] InlineAsm
-    * [ ] Retag
-    * [ ] AscribeUserType
+    * [x] FakeRead (ignored)
+    * [x] Retag (ignored)
+    * [x] AscribeUserType (ignored)
 * Terminator types in convert_basic_block:
     * [ ] Resume
     * [ ] Abort
-    * [ ] Unreachable
+    * [x] Unreachable
     * [ ] Drop
     * [ ] DropAndReplace
     * [ ] Call

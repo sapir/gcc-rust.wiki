@@ -12,6 +12,7 @@ General roadmap:
 * [x] Enums
 * [x] Function calls
 * [ ] References and dereferences
+* [ ] Arrays and slices
 * [ ] Access variables, globals by name
 * [ ] Static variables
 * [ ] Recursive types

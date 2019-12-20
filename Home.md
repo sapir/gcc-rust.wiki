@@ -16,6 +16,7 @@ General roadmap:
 * [ ] Static variables
 * [ ] Recursive types
 * [ ] Generics
+* [ ] Closures
 * [ ] Strings
 * [ ] Panics
 * [ ] Complete MIR expressions/statements/terminators support

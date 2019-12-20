@@ -44,7 +44,7 @@ General roadmap:
     * [ ] Slice
     * [x] RawPtr
     * [ ] Ref
-    * [ ] FnDef
+    * [x] FnDef
     * [ ] FnPtr
     * [ ] Dynamic
     * [ ] Closure
@@ -94,7 +94,7 @@ General roadmap:
     * [x] Unreachable
     * [ ] Drop
     * [ ] DropAndReplace
-    * [ ] Call
+    * [ ] Call (panics currently ignored)
     * [ ] Assert (currently skipped)
     * [ ] Yield
     * [ ] GeneratorDrop

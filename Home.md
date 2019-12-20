@@ -8,7 +8,7 @@ General roadmap:
 * [x] Match
 * [x] Tuples
 * [x] Basic math operators
-* [ ] Structs
+* [x] Structs
 * [ ] Enums
 * [ ] Access variables, globals by name
 * [ ] Function calls

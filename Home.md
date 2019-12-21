@@ -53,7 +53,7 @@ General roadmap:
     * [ ] Generator
     * [ ] GeneratorWitness
     * [ ] Never
-    * [ ] Projection
+    * [x] Projection
     * [ ] UnnormalizedProjection
     * [ ] Opaque
     * [ ] Param

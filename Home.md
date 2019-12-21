@@ -12,12 +12,12 @@ General roadmap:
 * [x] Enums
 * [x] Function calls
 * [x] References and dereferences
+* [x] Self-referential types
+* [ ] Generics
+* [ ] Closures
 * [ ] Arrays and slices
 * [ ] Access variables, globals by name
 * [ ] Static variables
-* [ ] Recursive types
-* [ ] Generics
-* [ ] Closures
 * [ ] Strings
 * [ ] Panics
 * [ ] Complete MIR expressions/statements/terminators support

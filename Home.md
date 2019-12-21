@@ -36,7 +36,7 @@ General roadmap:
 * TyKinds in do_convert_type:
     * [ ] Char
     * [ ] Float
-    * [ ] Adt
+    * [x] Adt
         * [x] struct
         * [x] enum
         * [x] union

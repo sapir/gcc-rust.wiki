@@ -78,7 +78,7 @@ General roadmap:
     * [ ] Len
     * [ ] Cast
     * [ ] NullaryOp
-        * [ ] SizeOf
+        * [x] SizeOf
         * [ ] Box
     * [x] UnaryOp
         * [x] Not

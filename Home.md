@@ -22,9 +22,9 @@ General roadmap:
 * [ ] Strings
 * [ ] Panics
 * [ ] Complete MIR expressions/statements/terminators support
-* [ ] Simplify compilation
+* [*] Simplify compilation
     * [*] Allow using rustc nightly https://github.com/rust-lang/rust/pull/67126
-    * [ ] Integrate compilation into the makefile, either with cargo or rustc
+    * [*] Integrate compilation into the makefile, either with cargo or rustc
 * [ ] Interoperability
     * [ ] Correct type layout
     * [ ] Correct parameter and return type ABI

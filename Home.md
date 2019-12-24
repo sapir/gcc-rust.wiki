@@ -13,7 +13,8 @@ General roadmap:
 * [x] Function calls
 * [x] References and dereferences
 * [x] Self-referential types
-* [ ] Generics
+* [x] Generics
+* [ ] Intrinsics
 * [ ] Closures
 * [ ] Arrays and slices
 * [ ] Access variables, globals by name

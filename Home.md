@@ -14,12 +14,10 @@ General roadmap:
 * [x] References and dereferences
 * [x] Self-referential types
 * [x] Generics
-* [ ] Intrinsics
-* [ ] Closures
-* [ ] Arrays and slices
-* [ ] Access variables, globals by name
-* [ ] Static variables
-* [ ] Strings
+* [x] Closures
+* [ ] Arrays, slices and strings
+* [ ] Trait objects
+* [ ] Global variables
 * [ ] Panics
 * [ ] Complete MIR expressions/statements/terminators support
 * [x] Simplify compilation
@@ -48,9 +46,9 @@ General roadmap:
     * [x] RawPtr
     * [x] Ref
     * [x] FnDef
-    * [ ] FnPtr
+    * [x] FnPtr
     * [ ] Dynamic
-    * [ ] Closure
+    * [x] Closure
     * [ ] Generator
     * [ ] GeneratorWitness
     * [ ] Never
@@ -93,13 +91,13 @@ General roadmap:
     * [x] AscribeUserType (ignored)
 * Terminator types in convert_basic_block:
     * [x] Unreachable
+    * [x] FalseEdges
+    * [x] FalseUnwind
+    * [x] DropAndReplace
+    * [x] Yield
+    * [x] GeneratorDrop
     * [ ] Call (panics currently ignored)
     * [ ] Assert (currently skipped)
-    * [ ] FalseEdges
-    * [ ] FalseUnwind
     * [ ] Drop
-    * [ ] DropAndReplace
     * [ ] Resume
     * [ ] Abort
-    * [ ] Yield
-    * [ ] GeneratorDrop

@@ -15,21 +15,23 @@ General roadmap:
 * [x] Self-referential types
 * [x] Generics
 * [x] Closures
-* [ ] Arrays, slices and strings
-* [ ] Trait objects
-* [ ] Global variables
-* [ ] Panics
-* [ ] Complete MIR expressions/statements/terminators support
-* [x] Simplify compilation
+* [x] Simplify compilation of gcc-rust
     * [x] Allow using rustc nightly https://github.com/rust-lang/rust/pull/67126
     * [x] Integrate compilation into the makefile, either with cargo or rustc
+* [ ] Output binary types: bin/lib
+* [ ] Correct type layout
+* [ ] Static (global) variables (requires type layout)
+* [ ] Array, slices and strings (often require statics)
+* [ ] Trait objects (often require statics)
+* [ ] Panics (require many of the above)
+* [ ] Support for Drop
+* [ ] Support for Box
+* [ ] Complete MIR expressions/statements/terminators support
 * [ ] Interoperability
-    * [ ] Correct type layout
     * [ ] Correct parameter and return type ABI
-    * [ ] External crate support
-    * [ ] Link with core
-    * [ ] Link with std
+    * [ ] Support for outputting rlibs and then linking with them
 * [ ] Correct variable scope
+* ...
 
 `unimplemented!` etc.:
 * TyKinds in do_convert_type:
